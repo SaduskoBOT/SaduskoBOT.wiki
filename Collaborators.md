@@ -5,7 +5,8 @@ They try to keep the wiki up-to-date at all time.
 
 ***
 
-Developers:
+Developer:
+
 [@Sadusko](https://github.com/Sadusko)
 
 
