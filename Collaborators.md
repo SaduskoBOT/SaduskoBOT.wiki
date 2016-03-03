@@ -8,6 +8,8 @@ They try to keep the wiki up-to-date at all time.
 Developers:
 [@Sadusko](https://github.com/Sadusko)
 
+
 Head-Moderators:
 [@MATTI9](https://github.com/MATTI9)
+
 [@WGSRangerWolf](https://github.com/WGSRangerWolf)
