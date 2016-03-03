@@ -5,14 +5,14 @@ They try to keep the wiki up-to-date at all time.
 
 ***
 
-Developer:
+**Developer:**
 
-[@Sadusko](https://github.com/Sadusko)
+* [@Sadusko](https://github.com/Sadusko)
 
 
 
-Head-Moderators:
+**Head-Moderators:**
 
-[@MATTI9](https://github.com/MATTI9)
+* [@MATTI9](https://github.com/MATTI9)
 
-[@WGSRangerWolf](https://github.com/WGSRangerWolf)
+* [@WGSRangerWolf](https://github.com/WGSRangerWolf)
