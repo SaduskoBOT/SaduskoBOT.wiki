@@ -3,6 +3,8 @@
 The collaborators are the people who work on the forum and on the wiki!
 They try to keep the wiki up-to-date at all time.
 
+***
+
 Developers:
 [@Sadusko](https://github.com/Sadusko)
 
