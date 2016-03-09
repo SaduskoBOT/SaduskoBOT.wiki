@@ -14,7 +14,7 @@ If you have any question that you would like to be private, please e-mail me at 
 ***
 
 ## Current version!
-1.2.5.1
+1.2.6.0
 
 
 
